@@ -1,0 +1,6 @@
+{
+  "name": "AIM",
+  "description": "An immersive 3D open-world desert survival exploration game with driveable vehicles, explorable buildings, crafting/upgrades, and alien encounters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
